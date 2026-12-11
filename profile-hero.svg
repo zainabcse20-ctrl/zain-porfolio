@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="heroProfileTitle heroProfileDesc">
+  <title id="heroProfileTitle">Zainab Profile Portrait Placeholder</title>
+  <desc id="heroProfileDesc">Stylized lavender and purple portrait illustration placeholder for Zainab</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3ecff" />
+      <stop offset="55%" stop-color="#e3d2ff" />
+      <stop offset="100%" stop-color="#c4a1ff" />
+    </linearGradient>
+    <linearGradient id="dressGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d3fc9" />
+      <stop offset="100%" stop-color="#3b1a78" />
+    </linearGradient>
+    <linearGradient id="hijabGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9d74f7" />
+      <stop offset="100%" stop-color="#5b2ea6" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7dfd4" />
+      <stop offset="100%" stop-color="#ecc5b4" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="200" cy="200" r="188" />
+    </clipPath>
+  </defs>
+
+  <circle cx="200" cy="200" r="196" fill="#ffffff" />
+  <g clip-path="url(#circleClip)">
+    <rect width="400" height="400" fill="url(#bgGrad)" />
+    <!-- Decorative soft circles -->
+    <circle cx="80" cy="90" r="55" fill="#ffffff" opacity="0.35" />
+    <circle cx="330" cy="110" r="40" fill="#8b5cf6" opacity="0.16" />
+    <circle cx="315" cy="315" r="70" fill="#ffffff" opacity="0.25" />
+
+    <!-- Subtle code brackets background -->
+    <text x="48" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700" fill="#5b2ea6" opacity="0.18">&lt;/&gt;</text>
+    <text x="302" y="235" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#5b2ea6" opacity="0.18">{ }</text>
+
+    <!-- Shoulders / Blazer -->
+    <path d="M84 395 C88 310, 134 276, 200 276 C266 276, 312 310, 316 395 Z" fill="url(#dressGrad)" />
+    <path d="M164 278 L200 330 L236 278 Z" fill="#f6f1ff" opacity="0.92" />
+
+    <!-- Headscarf / Hair silhouette -->
+    <path d="M126 196 C126 122, 160 88, 200 88 C240 88, 274 122, 274 196 C274 246, 256 286, 224 294 L176 294 C144 286, 126 246, 126 196 Z" fill="url(#hijabGrad)" />
+    <path d="M134 252 C148 286, 176 306, 200 306 C224 306, 252 286, 266 252 C244 272, 224 282, 200 282 C176 282, 156 272, 134 252 Z" fill="#472183" opacity="0.45" />
+
+    <!-- Neck & Face -->
+    <rect x="184" y="226" width="32" height="44" rx="14" fill="url(#skinGrad)" />
+    <ellipse cx="200" cy="176" rx="48" ry="56" fill="url(#skinGrad)" />
+
+    <!-- Gentle facial features -->
+    <path d="M174 162 Q182 156 190 162" fill="none" stroke="#3b1a78" stroke-width="3" stroke-linecap="round" />
+    <path d="M210 162 Q218 156 226 162" fill="none" stroke="#3b1a78" stroke-width="3" stroke-linecap="round" />
+    <circle cx="182" cy="175" r="4.2" fill="#2d1259" />
+    <circle cx="218" cy="175" r="4.2" fill="#2d1259" />
+    <circle cx="183.5" cy="173.5" r="1.4" fill="#ffffff" />
+    <circle cx="219.5" cy="173.5" r="1.4" fill="#ffffff" />
+    <path d="M186 198 Q200 210 214 198" fill="none" stroke="#9b4d6a" stroke-width="3.2" stroke-linecap="round" />
+    <ellipse cx="170" cy="188" rx="8" ry="4.5" fill="#e99aa8" opacity="0.4" />
+    <ellipse cx="230" cy="188" rx="8" ry="4.5" fill="#e99aa8" opacity="0.4" />
+
+    <!-- Sparkle accents -->
+    <path d="M98 250 L102 260 L112 264 L102 268 L98 278 L94 268 L84 264 L94 260 Z" fill="#ffffff" opacity="0.85" />
+    <path d="M306 140 L309 148 L317 151 L309 154 L306 162 L303 154 L295 151 L303 148 Z" fill="#ffffff" opacity="0.85" />
+  </g>
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#d8c3ff" stroke-width="4" />
+</svg>

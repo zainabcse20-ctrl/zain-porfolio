@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="projSolarTitle">
+  <title id="projSolarTitle">SolarSip Eco-Friendly Smart Product Preview</title>
+  <defs>
+    <linearGradient id="p3Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f0ff" />
+      <stop offset="100%" stop-color="#d2b8ff" />
+    </linearGradient>
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#3b1a78" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#p3Bg)" />
+  <circle cx="480" cy="95" r="56" fill="#ffffff" opacity="0.55" />
+  <circle cx="480" cy="95" r="34" fill="#c4b5fd" opacity="0.6" />
+
+  <!-- Smart Bottle Illustration -->
+  <g transform="translate(150, 46)">
+    <!-- Solar Cap -->
+    <rect x="42" y="10" width="76" height="28" rx="8" fill="#2d1259" />
+    <rect x="50" y="16" width="60" height="10" rx="3" fill="#a78bfa" />
+    <line x1="65" y1="16" x2="65" y2="26" stroke="#2d1259" stroke-width="2" />
+    <line x1="80" y1="16" x2="80" y2="26" stroke="#2d1259" stroke-width="2" />
+    <line x1="95" y1="16" x2="95" y2="26" stroke="#2d1259" stroke-width="2" />
+    <!-- Neck -->
+    <rect x="52" y="38" width="56" height="14" rx="4" fill="#ddd6fe" />
+    <!-- Bottle body -->
+    <rect x="24" y="52" width="112" height="230" rx="28" fill="url(#bottleGrad)" />
+    <rect x="38" y="68" width="16" height="196" rx="8" fill="#ffffff" opacity="0.16" />
+    <!-- Smart Display on Bottle -->
+    <rect x="46" y="120" width="68" height="68" rx="16" fill="#ffffff" opacity="0.95" />
+    <path d="M80 134 C80 134, 67 149, 67 158 C67 165, 73 171, 80 171 C87 171, 93 165, 93 158 C93 149, 80 134, 80 134 Z" fill="#7c3aed" />
+    <text x="64" y="182" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#3b1a78">100%</text>
+  </g>
+
+  <!-- Companion Eco Dashboard Card -->
+  <g transform="translate(320, 96)">
+    <rect width="210" height="196" rx="20" fill="#ffffff" />
+    <text x="22" y="38" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#3b1a78">SolarSip Smart UI</text>
+    <rect x="22" y="54" width="166" height="44" rx="12" fill="#f3ecff" />
+    <text x="36" y="74" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#5b2ea6">Solar Charge</text>
+    <rect x="36" y="82" width="136" height="8" rx="4" fill="#ddd6fe" />
+    <rect x="36" y="82" width="112" height="8" rx="4" fill="#7c3aed" />
+
+    <rect x="22" y="110" width="166" height="62" rx="12" fill="#f8f5ff" stroke="#e4d6ff" stroke-width="1.5" />
+    <text x="36" y="134" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#5b2ea6">UV-C Purification</text>
+    <text x="36" y="156" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#2d1259">Eco Mode Active</text>
+  </g>
+</svg>

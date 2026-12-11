@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="projWebTitle">
+  <title id="projWebTitle">Web Development Projects Collection Preview</title>
+  <defs>
+    <linearGradient id="p4Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ebff" />
+      <stop offset="100%" stop-color="#c39eff" />
+    </linearGradient>
+    <linearGradient id="p4Code" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b1a78" />
+      <stop offset="100%" stop-color="#240e4d" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#p4Bg)" />
+  <circle cx="510" cy="290" r="95" fill="#ffffff" opacity="0.28" />
+
+  <!-- Code Editor Card -->
+  <rect x="56" y="54" width="310" height="236" rx="18" fill="url(#p4Code)" />
+  <circle cx="84" cy="78" r="5" fill="#c4b5fd" />
+  <circle cx="102" cy="78" r="5" fill="#a78bfa" />
+  <circle cx="120" cy="78" r="5" fill="#7c3aed" />
+  <rect x="80" y="106" width="90" height="10" rx="5" fill="#c4b5fd" />
+  <rect x="96" y="128" width="160" height="10" rx="5" fill="#8b5cf6" />
+  <rect x="96" y="150" width="130" height="10" rx="5" fill="#ddd6fe" opacity="0.8" />
+  <rect x="112" y="172" width="180" height="10" rx="5" fill="#a78bfa" />
+  <rect x="96" y="194" width="110" height="10" rx="5" fill="#ddd6fe" opacity="0.8" />
+  <rect x="80" y="216" width="76" height="10" rx="5" fill="#c4b5fd" />
+
+  <!-- Overlapping Responsive UI Card -->
+  <rect x="278" y="110" width="266" height="214" rx="18" fill="#ffffff" />
+  <rect x="298" y="132" width="226" height="66" rx="12" fill="#ede4ff" />
+  <rect x="316" y="150" width="110" height="12" rx="6" fill="#5b2ea6" />
+  <rect x="316" y="170" width="165" height="8" rx="4" fill="#8b5cf6" opacity="0.6" />
+
+  <rect x="298" y="214" width="106" height="88" rx="12" fill="#f7f3ff" stroke="#e2d4ff" stroke-width="1.5" />
+  <rect x="418" y="214" width="106" height="88" rx="12" fill="#6d3fc9" />
+  <rect x="314" y="236" width="54" height="10" rx="5" fill="#5b2ea6" />
+  <rect x="314" y="254" width="74" height="8" rx="4" fill="#c4b5fd" />
+  <rect x="434" y="236" width="54" height="10" rx="5" fill="#ffffff" />
+  <rect x="434" y="254" width="74" height="8" rx="4" fill="#ddd6fe" />
+</svg>
